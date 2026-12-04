@@ -10,5 +10,7 @@ cask "nd-image-converter" do
   desc "Free and open-source image, video, and media conversion toolkit"
   homepage "https://duongtruongdp.net"
 
+  depends_on macos: ">= :monterey"
+
   app "ND Image Converter.app"
 end
